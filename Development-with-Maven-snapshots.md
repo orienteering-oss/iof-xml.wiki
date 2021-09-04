@@ -23,3 +23,19 @@ You can upload to Sonatype snapshot repo for yourself or others to test the snap
         </dependency>
     </dependencies>
 ```
+
+**Add test code in your file (e.g. `Hello.kt`):**
+
+```kotlin
+import iofXml.v3.StartTimeAllocationRequest
+
+fun main(args: Array<String>) {
+    println(StartTimeAllocationRequest())
+}
+```
+
+**Compile and run:**
+
+```shell
+mvn clean compile && mvn exec:java -Dexec.mainClass=org.example.HelloKt
+```
